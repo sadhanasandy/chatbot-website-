@@ -1,0 +1,22 @@
+.coffee-shop {
+    padding: 12px;
+    border-radius: 16px;
+    width: 350px;
+    border-color: 1pxsolid yellow;
+
+}
+.coffee-img {
+     width::200px;
+#coffee-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+
+}
+
+.coffee-shop button{
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: blue;
+}
